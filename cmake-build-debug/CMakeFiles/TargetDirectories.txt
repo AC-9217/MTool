@@ -1,0 +1,3 @@
+D:/fan/Project/clion/Matrix Calculator/cmake-build-debug/CMakeFiles/Matrix_Calculator.dir
+D:/fan/Project/clion/Matrix Calculator/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/fan/Project/clion/Matrix Calculator/cmake-build-debug/CMakeFiles/rebuild_cache.dir
